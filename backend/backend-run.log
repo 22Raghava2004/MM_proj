@@ -60,3 +60,9 @@
 2026-05-18T10:46:03.935+05:30  INFO 32832 --- [trendpilot-backend] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
 2026-05-18T10:46:03.936+05:30  INFO 32832 --- [trendpilot-backend] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
 2026-05-18T10:46:03.937+05:30  INFO 32832 --- [trendpilot-backend] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-05-18T10:51:31.578+05:30  WARN 32832 --- [trendpilot-backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m35s489ms468탎700ns).
+2026-05-18T11:16:51.903+05:30  WARN 32832 --- [trendpilot-backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=20m50s198ms153탎500ns).
+2026-05-18T12:00:54.890+05:30  WARN 32832 --- [trendpilot-backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=44m2s987ms548탎900ns).
+2026-05-18T13:08:07.534+05:30  WARN 32832 --- [trendpilot-backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h3m12s574ms433탎800ns).
+2026-05-18T13:23:38.982+05:30  WARN 32832 --- [trendpilot-backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=12m1s404ms554탎).
+2026-05-18T13:39:32.902+05:30  WARN 32832 --- [trendpilot-backend] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=12m23s883ms813탎400ns).
